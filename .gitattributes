@@ -1,0 +1,22 @@
+# Text files
+* text=auto eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Academic documents
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+
+# Compressed files
+*.zip binary
